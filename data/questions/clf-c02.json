@@ -1,0 +1,452 @@
+[
+  {
+    "id": "clf-q-001",
+    "text": "Which AWS security service can help identify software vulnerabilities and unintended network exposure in Amazon EC2 instances, container images, and Lambda functions?",
+    "options": {
+      "A": "AWS WAF",
+      "B": "Amazon Inspector",
+      "C": "AWS Shield",
+      "D": "Amazon GuardDuty"
+    },
+    "correctAnswer": "B",
+    "explanation": "Amazon Inspector is an automated vulnerability management service that continually scans AWS workloads for software vulnerabilities and unintended network exposure. AWS WAF is a web application firewall, AWS Shield protects against DDoS, and Amazon GuardDuty is a threat detection service that monitors for malicious activity.",
+    "domain": "Security and Compliance",
+    "topic": "Security Services",
+    "references": ["Amazon Inspector Developer Guide", "AWS Security Best Practices"]
+  },
+  {
+    "id": "clf-q-002",
+    "text": "According to the AWS Shared Responsibility Model, which of the following is a responsibility of the customer?",
+    "options": {
+      "A": "Configuring security groups and network access control lists (NACLs)",
+      "B": "Maintaining physical security of the data centers hosting AWS services",
+      "C": "Patching the virtualization hypervisor layer on EC2 hosts",
+      "D": "Disposing of decommissioned storage devices and hard drives"
+    },
+    "correctAnswer": "A",
+    "explanation": "Under the AWS Shared Responsibility Model, the customer is responsible for 'security IN the cloud', which includes configuring security groups, NACLs, firewalls, operating system patching, and data encryption. AWS is responsible for 'security OF the cloud' (physical facilities, infrastructure hardware, hypervisor).",
+    "domain": "Security and Compliance",
+    "topic": "Shared Responsibility Model",
+    "references": ["AWS Shared Responsibility Model Documentation"]
+  },
+  {
+    "id": "clf-q-003",
+    "text": "Which AWS service provides users with an on-demand download of AWS security and compliance reports, such as SOC, PCI, and ISO certificates?",
+    "options": {
+      "A": "AWS Artifact",
+      "B": "AWS Secrets Manager",
+      "C": "AWS CloudTrail",
+      "D": "AWS Trusted Advisor"
+    },
+    "correctAnswer": "A",
+    "explanation": "AWS Artifact is your go-to, central resource for compliance-related information. It provides on-demand access to AWS security and compliance reports and select online agreements.",
+    "domain": "Security and Compliance",
+    "topic": "Security Services",
+    "references": ["AWS Artifact User Guide"]
+  },
+  {
+    "id": "clf-q-004",
+    "text": "What design principle of the AWS Cloud refers to a system's ability to automatically scale up or down its infrastructure resources in response to changing demand?",
+    "options": {
+      "A": "Elasticity",
+      "B": "High Availability",
+      "C": "Fault Tolerance",
+      "D": "Loose Coupling"
+    },
+    "correctAnswer": "A",
+    "explanation": "Elasticity is the power to scale computing resources up or down easily and automatically as load changes, ensuring that you pay only for what you use.",
+    "domain": "Cloud Concepts",
+    "topic": "AWS Cloud Value Proposition",
+    "references": ["AWS Cloud Economics Center", "AWS Overview Whitepaper"]
+  },
+  {
+    "id": "clf-q-005",
+    "text": "A company wants to receive an alert whenever their estimated monthly AWS costs exceed a specific threshold. Which AWS service or tool should they use?",
+    "options": {
+      "A": "AWS Budgets",
+      "B": "AWS Cost Explorer",
+      "C": "AWS Pricing Calculator",
+      "D": "AWS Cost and Usage Report (CUR)"
+    },
+    "correctAnswer": "A",
+    "explanation": "AWS Budgets lets you set custom budgets that alert you when your costs or usage exceed (or are forecasted to exceed) your budgeted amount. Cost Explorer is used to visualize and analyze historical costs, not send alerts. AWS Pricing Calculator estimates costs before building, and CUR provides granular raw billing logs.",
+    "domain": "Billing, Pricing, and Support",
+    "topic": "Billing and Cost Management",
+    "references": ["AWS Budgets User Guide"]
+  },
+  {
+    "id": "clf-q-006",
+    "text": "Which AWS support plan provides access to a dedicated Technical Account Manager (TAM) and 15-minute response times for critical systems down?",
+    "options": {
+      "A": "Developer Support",
+      "B": "Enterprise Support",
+      "C": "Business Support",
+      "D": "Basic Support"
+    },
+    "correctAnswer": "B",
+    "explanation": "The Enterprise Support plan is the only support plan that includes a dedicated Technical Account Manager (TAM) to guide your operations and architecture. It also provides the fastest response time (under 15 minutes) for business-critical system failures.",
+    "domain": "Billing, Pricing, and Support",
+    "topic": "Support Plans",
+    "references": ["AWS Support Plans Comparison"]
+  },
+  {
+    "id": "clf-q-007",
+    "text": "What is the primary benefit of consolidating multiple AWS accounts under AWS Organizations and utilizing consolidated billing?",
+    "options": {
+      "A": "Automatic data replication between all VPCs in all accounts",
+      "B": "A single payment method and potential volume discounts across all accounts",
+      "C": "Automatic installation of software patches on EC2 instances across accounts",
+      "D": "Prevention of all security breaches through a unified security group configuration"
+    },
+    "correctAnswer": "B",
+    "explanation": "Consolidated billing allows you to combine usage across accounts in your organization to share volume pricing discounts (such as tiering discounts for Amazon S3). It also provides a single payment method for all accounts.",
+    "domain": "Billing, Pricing, and Support",
+    "topic": "Billing and Cost Management",
+    "references": ["AWS Organizations User Guide"]
+  },
+  {
+    "id": "clf-q-008",
+    "text": "Which AWS service is a managed, highly available, and durable relational database engine that is compatible with MySQL and PostgreSQL?",
+    "options": {
+      "A": "Amazon DynamoDB",
+      "B": "Amazon Redshift",
+      "C": "Amazon Aurora",
+      "D": "Amazon ElastiCache"
+    },
+    "correctAnswer": "C",
+    "explanation": "Amazon Aurora is a fully managed, relational database engine compatible with MySQL and PostgreSQL, offering high performance and availability. DynamoDB is NoSQL, Redshift is a data warehouse, and ElastiCache is an in-memory caching service.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Database Services",
+    "references": ["Amazon Aurora Product Overview"]
+  },
+  {
+    "id": "clf-q-009",
+    "text": "Which AWS global infrastructure component consists of one or more discrete data centers, each with redundant power, networking, and connectivity, housed in separate facilities?",
+    "options": {
+      "A": "Edge Location",
+      "B": "Availability Zone",
+      "C": "AWS Region",
+      "D": "Local Zone"
+    },
+    "correctAnswer": "B",
+    "explanation": "An Availability Zone (AZ) is one or more discrete data centers with redundant power, networking, and connectivity in an AWS Region. An AWS Region is a physical location in the world where AWS clusters multiple Availability Zones.",
+    "domain": "Cloud Concepts",
+    "topic": "AWS Global Infrastructure",
+    "references": ["AWS Global Infrastructure Map", "Overview of AWS Whitepaper"]
+  },
+  {
+    "id": "clf-q-010",
+    "text": "A user wants to run a serverless, event-driven snippet of code without provisioning or managing any servers. Which AWS compute service should they choose?",
+    "options": {
+      "A": "Amazon EC2",
+      "B": "AWS Lambda",
+      "C": "Amazon ECS",
+      "D": "AWS Elastic Beanstalk"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS Lambda allows you to run code without provisioning or managing servers. You pay only for the compute time you consume. EC2, ECS (containers), and Elastic Beanstalk (PaaS) require provisioning or configuration of underlying servers or infrastructure.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Compute Services",
+    "references": ["AWS Lambda Product Page"]
+  },
+  {
+    "id": "clf-q-011",
+    "text": "Which AWS cloud service is designed to serve as a fast and secure content delivery network (CDN) that delivers data, videos, and applications globally with low latency?",
+    "options": {
+      "A": "Amazon Route 53",
+      "B": "Amazon CloudFront",
+      "C": "AWS Direct Connect",
+      "D": "AWS VPN"
+    },
+    "correctAnswer": "B",
+    "explanation": "Amazon CloudFront is a fast content delivery network (CDN) service that securely delivers data, videos, applications, and APIs to customers globally with low latency and high transfer speeds. Route 53 is a DNS service, Direct Connect is a dedicated physical network connection, and VPN provides an encrypted tunnel.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Networking and Content Delivery",
+    "references": ["Amazon CloudFront Developer Guide"]
+  },
+  {
+    "id": "clf-q-012",
+    "text": "What does the AWS 'Shared Responsibility Model' represent?",
+    "options": {
+      "A": "Splitting the cloud infrastructure cost equally among users",
+      "B": "The division of security duties between AWS and the customer",
+      "C": "The joint development of cloud applications by AWS engineers and client developers",
+      "D": "Shared network bandwidth allocations among AWS data centers"
+    },
+    "correctAnswer": "B",
+    "explanation": "The AWS Shared Responsibility Model specifies the division of operational and security responsibilities. AWS manages security OF the cloud (underlying hardware, hypervisor, facilities), and the customer manages security IN the cloud (data, OS, configurations, IAM).",
+    "domain": "Security and Compliance",
+    "topic": "Shared Responsibility Model",
+    "references": ["AWS Shared Responsibility Model Documentation"]
+  },
+  {
+    "id": "clf-q-013",
+    "text": "Which tool provides recommendations to help users follow AWS best practices across five categories: Cost Optimization, Security, Fault Tolerance, Performance, and Service Limits?",
+    "options": {
+      "A": "AWS Systems Manager",
+      "B": "AWS Trusted Advisor",
+      "C": "AWS Config",
+      "D": "AWS Inspector"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS Trusted Advisor is an online tool that provides real-time guidance to help you provision your resources following AWS best practices across those five categories. Systems Manager is for operational management, Config is for resource tracking, and Inspector is for vulnerability scanning.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Management and Governance",
+    "references": ["AWS Trusted Advisor Guide"]
+  },
+  {
+    "id": "clf-q-014",
+    "text": "Which AWS pricing model is best suited for workloads with flexible start and end times that can handle interruptions, offering the deepest discounts?",
+    "options": {
+      "A": "On-Demand Instances",
+      "B": "Reserved Instances",
+      "C": "Spot Instances",
+      "D": "Savings Plans"
+    },
+    "correctAnswer": "C",
+    "explanation": "Spot Instances allow you to request spare Amazon EC2 computing capacity for up to 90% off the On-Demand price. The tradeoff is that these instances can be reclaimed by AWS with a 2-minute warning if capacity is needed elsewhere. Therefore, they are ideal for interruption-tolerant workloads.",
+    "domain": "Billing, Pricing, and Support",
+    "topic": "Pricing Models",
+    "references": ["Amazon EC2 Pricing Guide"]
+  },
+  {
+    "id": "clf-q-015",
+    "text": "Under the AWS Well-Architected Framework, which pillar focuses on the ability to run workloads effectively, gain insight into their operations, and continuously improve supporting processes?",
+    "options": {
+      "A": "Operational Excellence",
+      "B": "Reliability",
+      "C": "Security",
+      "D": "Performance Efficiency"
+    },
+    "correctAnswer": "A",
+    "explanation": "The Operational Excellence pillar focuses on running and monitoring systems to deliver business value, and continually improving processes and procedures. Other pillars are Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability.",
+    "domain": "Cloud Concepts",
+    "topic": "AWS Well-Architected Framework",
+    "references": ["AWS Well-Architected Framework Whitepaper"]
+  },
+  {
+    "id": "clf-q-016",
+    "text": "Which service acts as an automated threat detection system that continuously monitors your AWS accounts, workloads, and data stored in S3 for malicious activity?",
+    "options": {
+      "A": "Amazon Macie",
+      "B": "Amazon Inspector",
+      "C": "Amazon GuardDuty",
+      "D": "AWS Shield"
+    },
+    "correctAnswer": "C",
+    "explanation": "Amazon GuardDuty is a threat detection service that continuously monitors for malicious activity and unauthorized behavior to protect your AWS accounts, workloads, and data in S3. Macie is specifically for sensitive data discovery (PII) in S3. Inspector scans for software vulnerabilities.",
+    "domain": "Security and Compliance",
+    "topic": "Security Services",
+    "references": ["Amazon GuardDuty Developer Guide"]
+  },
+  {
+    "id": "clf-q-017",
+    "text": "A user wants to establish a dedicated, private physical network connection from their on-premises data center to the AWS Cloud. Which service should they use?",
+    "options": {
+      "A": "AWS Direct Connect",
+      "B": "AWS Site-to-Site VPN",
+      "C": "Amazon VPC Transit Gateway",
+      "D": "AWS PrivateLink"
+    },
+    "correctAnswer": "A",
+    "explanation": "AWS Direct Connect links your internal network to an AWS Direct Connect location over a standard Ethernet fiber-optic cable, bypassing the public internet for a dedicated, private connection. Site-to-Site VPN is encrypted but goes over the public internet.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Networking and Content Delivery",
+    "references": ["AWS Direct Connect Product Page"]
+  },
+  {
+    "id": "clf-q-018",
+    "text": "What type of storage is Amazon Elastic Block Store (EBS) commonly used for?",
+    "options": {
+      "A": "Object storage for web assets and backups",
+      "B": "Persistent block-level storage volumes for Amazon EC2 virtual machines",
+      "C": "Temporary caching for web application sessions",
+      "D": "A shared network file system accessible by thousands of concurrent servers"
+    },
+    "correctAnswer": "B",
+    "explanation": "Amazon EBS provides block-level storage volumes for use with EC2 instances. It acts like a virtual hard drive for EC2. Object storage is Amazon S3, temporary caching is ElastiCache, and the shared network file system is Amazon EFS.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Storage Services",
+    "references": ["Amazon EBS Documentation"]
+  },
+  {
+    "id": "clf-q-019",
+    "text": "Which AWS service is used to track user activity and API calls across your AWS infrastructure, enabling auditing, security monitoring, and operational troubleshooting?",
+    "options": {
+      "A": "Amazon CloudWatch",
+      "B": "AWS CloudTrail",
+      "C": "AWS Config",
+      "D": "AWS Trusted Advisor"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS CloudTrail records AWS API calls and user events, tracking 'who did what, when, and from where'. Amazon CloudWatch focuses on performance monitoring, metrics, alarms, and application log files. AWS Config tracks configuration history and compliance of resources.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Management and Governance",
+    "references": ["AWS CloudTrail User Guide"]
+  },
+  {
+    "id": "clf-q-020",
+    "text": "Which AWS pricing feature allows a company to receive discounted hourly rates in exchange for committing to a consistent amount of compute usage (measured in $/hour) for a 1-year or 3-year term?",
+    "options": {
+      "A": "On-Demand Instances",
+      "B": "Savings Plans",
+      "C": "Spot Instances",
+      "D": "Volume Discounts"
+    },
+    "correctAnswer": "B",
+    "explanation": "Savings Plans is a flexible pricing model that offers low prices on EC2, Fargate, and Lambda usage, in exchange for a commitment to a consistent amount of compute usage (e.g., $10/hour) for a 1 or 3-year term.",
+    "domain": "Billing, Pricing, and Support",
+    "topic": "Pricing Models",
+    "references": ["AWS Savings Plans User Guide"]
+  },
+  {
+    "id": "clf-q-021",
+    "text": "Which AWS tool enables you to estimate the cost of a new architectural solution on AWS before you build it?",
+    "options": {
+      "A": "AWS Billing Dashboard",
+      "B": "AWS Pricing Calculator",
+      "C": "AWS Cost Explorer",
+      "D": "AWS Budgets"
+    },
+    "correctAnswer": "B",
+    "explanation": "The AWS Pricing Calculator is a web-based planning tool to estimate costs for your proposed AWS use cases. Cost Explorer, Budgets, and the Billing Dashboard are used to analyze and track actual costs after resources are launched.",
+    "domain": "Billing, Pricing, and Support",
+    "topic": "Billing and Cost Management",
+    "references": ["AWS Pricing Calculator Guide"]
+  },
+  {
+    "id": "clf-q-022",
+    "text": "Under the Shared Responsibility Model, which security task is the sole responsibility of AWS?",
+    "options": {
+      "A": "Encrypting customer data at rest and in transit",
+      "B": "Managing physical security of hardware and data centers",
+      "C": "Configuring IAM user passwords and multi-factor authentication (MFA)",
+      "D": "Updating the guest operating system on EC2 instances"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS is responsible for security OF the cloud, which includes physical data center security (fences, guards, biometric access, cameras), network infrastructure, and physical host hypervisors. Encryption, IAM configuration, and OS patching are customer responsibilities.",
+    "domain": "Security and Compliance",
+    "topic": "Shared Responsibility Model",
+    "references": ["AWS Shared Responsibility Model Documentation"]
+  },
+  {
+    "id": "clf-q-023",
+    "text": "Which pillar of the AWS Well-Architected Framework focuses on minimizing environmental impacts, such as reducing energy consumption and optimizing resources?",
+    "options": {
+      "A": "Operational Excellence",
+      "B": "Sustainability",
+      "C": "Cost Optimization",
+      "D": "Reliability"
+    },
+    "correctAnswer": "B",
+    "explanation": "The Sustainability pillar was added to the AWS Well-Architected Framework to focus on environmental impacts, resource utilization, and reducing carbon footprints.",
+    "domain": "Cloud Concepts",
+    "topic": "AWS Well-Architected Framework",
+    "references": ["AWS Well-Architected Framework: Sustainability Pillar"]
+  },
+  {
+    "id": "clf-q-024",
+    "text": "What is the primary function of Amazon Route 53?",
+    "options": {
+      "A": "A physical networking connection for high bandwidth",
+      "B": "A serverless compute engine for executing background tasks",
+      "C": "A highly available and scalable Domain Name System (DNS) web service",
+      "D": "A managed file storage service for container applications"
+    },
+    "correctAnswer": "C",
+    "explanation": "Amazon Route 53 is a highly available and scalable cloud Domain Name System (DNS) web service designed to route end users to internet applications by translating human-readable names (like www.example.com) into numeric IP addresses.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Networking and Content Delivery",
+    "references": ["Amazon Route 53 Developer Guide"]
+  },
+  {
+    "id": "clf-q-025",
+    "text": "Which S3 storage class is optimized for data that is rarely accessed, requires retrieval times in minutes or hours, and offers the lowest storage cost?",
+    "options": {
+      "A": "Amazon S3 Standard",
+      "B": "Amazon S3 Intelligent-Tiering",
+      "C": "Amazon S3 Glacier Flexible Retrieval",
+      "D": "Amazon S3 Standard-Infrequent Access (S3 Standard-IA)"
+    },
+    "correctAnswer": "C",
+    "explanation": "Amazon S3 Glacier Flexible Retrieval (formerly S3 Glacier) is a secure, durable, and low-cost storage class for data archiving, with retrieval times ranging from minutes to hours. S3 Standard is for active data, Standard-IA is for data accessed less frequently but needs millisecond access, and Intelligent-Tiering optimizes costs automatically.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Storage Services",
+    "references": ["Amazon S3 Storage Classes Guide"]
+  },
+  {
+    "id": "clf-q-026",
+    "text": "A developer wants to set up automated, scheduled backup configurations for EC2 instances and EBS volumes. Which AWS service is designed specifically for orchestrating backups?",
+    "options": {
+      "A": "AWS Storage Gateway",
+      "B": "AWS Backup",
+      "C": "Amazon S3 Glacier",
+      "D": "AWS Config"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS Backup is a fully managed service that makes it easy to centralize and automate data protection across AWS services, including EC2 instances, EBS volumes, RDS databases, and EFS file systems.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Storage Services",
+    "references": ["AWS Backup Developer Guide"]
+  },
+  {
+    "id": "clf-q-027",
+    "text": "What AWS service allows users to deploy and manage applications in the AWS Cloud without worrying about the underlying infrastructure that runs those applications?",
+    "options": {
+      "A": "Amazon EC2",
+      "B": "AWS Elastic Beanstalk",
+      "C": "AWS CloudFormation",
+      "D": "Amazon ECS"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS Elastic Beanstalk is an easy-to-use Platform-as-a-Service (PaaS) for deploying and scaling web applications and services. You simply upload your code, and Elastic Beanstalk automatically handles the deployment, provisioning, load balancing, and scaling.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Compute Services",
+    "references": ["AWS Elastic Beanstalk Developer Guide"]
+  },
+  {
+    "id": "clf-q-028",
+    "text": "Which AWS security service uses machine learning to automatically discover, classify, and protect sensitive data, such as personally identifiable information (PII), stored in Amazon S3?",
+    "options": {
+      "A": "Amazon Inspector",
+      "B": "Amazon Macie",
+      "C": "Amazon GuardDuty",
+      "D": "AWS Shield"
+    },
+    "correctAnswer": "B",
+    "explanation": "Amazon Macie is a fully managed data security and privacy service that uses machine learning and pattern matching to discover and protect sensitive data (such as names, addresses, credit cards) in Amazon S3.",
+    "domain": "Security and Compliance",
+    "topic": "Security Services",
+    "references": ["Amazon Macie Product Overview"]
+  },
+  {
+    "id": "clf-q-029",
+    "text": "Which of the following is a primary benefit of moving to the AWS Cloud compared to running workloads in an on-premises data center?",
+    "options": {
+      "A": "High capital expenditures (CapEx) instead of variable operating expenses (OpEx)",
+      "B": "Eliminating the need to design applications for high availability",
+      "C": "Trading fixed capital expense for variable operational expense",
+      "D": "Increasing time-to-market due to complex hardware procurement cycles"
+    },
+    "correctAnswer": "C",
+    "explanation": "One of the 6 advantages of Cloud Computing is trading fixed capital expense (CapEx) for variable operational expense (OpEx). Instead of buying expensive hardware before you use it, you pay only for the resources you consume when you consume them.",
+    "domain": "Cloud Concepts",
+    "topic": "AWS Cloud Value Proposition",
+    "references": ["Overview of AWS Whitepaper", "AWS Cloud Economics"]
+  },
+  {
+    "id": "clf-q-030",
+    "text": "Which AWS service provides an interactive, graph-like network diagram of configurations and monitors compliance rules for your resources over time?",
+    "options": {
+      "A": "AWS Systems Manager",
+      "B": "AWS Config",
+      "C": "AWS Artifact",
+      "D": "AWS Trusted Advisor"
+    },
+    "correctAnswer": "B",
+    "explanation": "AWS Config is a service that enables you to assess, audit, and evaluate the configurations of your AWS resources. It records configurations and tracks resource changes over time to ensure compliance with organization rules.",
+    "domain": "Cloud Technology and Services",
+    "topic": "Management and Governance",
+    "references": ["AWS Config Developer Guide"]
+  }
+]
